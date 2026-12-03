@@ -1,6 +1,8 @@
 # abelnotes-viewer
 
-專為 **AbelNotes** 打造的唯讀數位筆記與速寫檢視器（React + TypeScript 元件庫與獨立預覽環境），可直接嵌入任何 React Web 專案或管理後台使用。
+> **非官方第三方專案（Unofficial Project）**：本專案為獨立開發的唯讀檢視器，用於檢視 `.abelnote` / `.ncnote` 與 Loose Store 筆記檔案，與官方 [AbelNotes](https://abelnotes.app) 專案或原作者 Joy 無任何從屬、合作或背書關係。`"AbelNotes"` 為 Joy (© 2026) 之商標。
+
+專為 **AbelNotes** 筆記格式打造的唯讀數位筆記與速寫檢視器（React + TypeScript 元件庫與獨立預覽環境），可直接嵌入任何 React Web 專案或管理後台使用。
 
 ## 支援特性
 
@@ -59,3 +61,8 @@ export default function AbelNotesPage() {
 ```
 
 或依路由拆分為 `<AbelNotesLibrary />` 與 `<AbelNoteReader />` 分別對應列表頁與單篇閱讀頁。
+
+## 致謝與商標聲明（Acknowledgments & Trademark Notice）
+
+- 本專案之檔案格式解析與畫布渲染規格參考自開源專案 **[AbelNotes](https://abelnotes.app)**（原版採用 AGPL-3.0 授權）。
+- **"AbelNotes"** 名稱、字標與 Logo 皆為原作者 **Joy (© 2026)** 之商標。本專案為社群獨立維護之非官方第三方唯讀檢視工具，未使用官方 Logo，亦不代表官方專案立場。
