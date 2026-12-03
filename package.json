@@ -1,6 +1,6 @@
 {
   "name": "abelnotes-viewer",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": false,
   "description": "Read-only digital notebook & infinite sketch viewer for AbelNotes (.abelnote / .ncnote / loose store)",
   "license": "MIT",
