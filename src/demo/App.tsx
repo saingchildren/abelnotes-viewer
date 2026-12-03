@@ -158,14 +158,24 @@ export default function App() {
             <h1 className="text-[18px] font-bold tracking-tight text-[#181818]">
               AbelNotes Viewer
             </h1>
-            <a
-              href="https://github.com/saingchildren/abelnotes-viewer"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[14px] font-normal text-[#6A6A6A] transition-colors hover:text-[#181818]"
-            >
-              GitHub
-            </a>
+            <div className="flex items-center gap-4">
+              <a
+                href="https://www.npmjs.com/package/abelnotes-viewer"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[14px] font-normal text-[#6A6A6A] transition-colors hover:text-[#181818]"
+              >
+                npm
+              </a>
+              <a
+                href="https://github.com/saingchildren/abelnotes-viewer"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[14px] font-normal text-[#6A6A6A] transition-colors hover:text-[#181818]"
+              >
+                GitHub
+              </a>
+            </div>
           </div>
 
           {/* Primary Dropzone */}
