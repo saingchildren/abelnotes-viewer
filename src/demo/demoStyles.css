@@ -1,0 +1,15 @@
+@import "@fontsource-variable/geist";
+@import "katex/dist/katex.min.css";
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    font-family: "Geist Variable", "Geist", -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif;
+    color: #181818;
+    background-color: #ffffff;
+  }
+}

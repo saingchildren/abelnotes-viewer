@@ -1,0 +1,91 @@
+{
+  "name": "abelnotes-viewer",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Read-only digital notebook & infinite sketch viewer for AbelNotes (.abelnote / .ncnote / loose store)",
+  "license": "MIT",
+  "keywords": [
+    "abelnotes",
+    "handwriting",
+    "notebook",
+    "viewer",
+    "canvas",
+    "react"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "type": "module",
+  "main": "./dist/lib/index.cjs",
+  "module": "./dist/lib/index.js",
+  "types": "./dist/lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/lib/index.d.ts",
+      "import": "./dist/lib/index.js",
+      "require": "./dist/lib/index.cjs"
+    },
+    "./server": {
+      "types": "./dist/server/index.d.ts",
+      "import": "./dist/server/index.js",
+      "require": "./dist/server/index.cjs"
+    }
+  },
+  "typesVersions": {
+    "*": {
+      "server": [
+        "./dist/server/index.d.ts"
+      ]
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "vite --port 5178 --host",
+    "build": "tsc -b && vite build",
+    "clean:lib": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "build:lib": "npm run clean:lib && tsc -p tsconfig.lib.json && vite build --config vite.lib.config.ts",
+    "prepublishOnly": "npm run typecheck && npm run lint && npm test && npm run build:lib",
+    "pack:check": "npm run build:lib && npm pack --dry-run",
+    "typecheck": "tsc -b --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "preview": "vite preview --port 5178 --host"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "fflate": "^0.8.2",
+    "katex": "^0.16.21",
+    "pdfjs-dist": "^5.2.133",
+    "reicon-react": "^1.2.6",
+    "tailwind-merge": "^3.3.0"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.21.0",
+    "@fontsource-variable/geist": "^5.2.6",
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/katex": "^0.16.7",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.21.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "globals": "^15.15.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^4.1.7",
+    "typescript": "~5.7.2",
+    "typescript-eslint": "^8.24.1",
+    "vite": "^6.2.0",
+    "vitest": "^3.1.3"
+  }
+}
