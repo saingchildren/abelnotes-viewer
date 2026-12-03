@@ -105,6 +105,7 @@ export default defineConfig(({ mode }) => {
     path.resolve(__dirname, "AbelNotes");
 
   return {
+    base: "./",
     plugins: [react(), tailwindcss(), abelNotesDevApiPlugin(dataRoot)],
     resolve: {
       alias: {

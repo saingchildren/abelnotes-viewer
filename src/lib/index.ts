@@ -23,6 +23,11 @@ export {
   type ParsedAbelNoteArchive,
 } from "./codec/archiveDataSource";
 export {
+  BrowserBundleDataSource,
+  extractFilesFromDataTransfer,
+  type IngestSummary,
+} from "./codec/browserBundleDataSource";
+export {
   CompositeAbelNotesDataSource,
   HttpAbelNotesDataSource,
   type HttpDataSourceOptions,
